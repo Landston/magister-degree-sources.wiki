@@ -7,6 +7,7 @@
 # Аналитика
 
 * https://www.iemag.ru/analitics/detail.php?ID=16153 - Аналитическая составляющая операционной CRM
+* https://vc.ru/services/386476-pochemu-biznes-analitika-vazhna-pryamo-seychas - пара слов о важности бизнес анализа
 
 # Примеры работ
 
