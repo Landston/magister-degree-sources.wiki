@@ -7,3 +7,7 @@
 # Аналитика
 
 * https://www.iemag.ru/analitics/detail.php?ID=16153 - Аналитическая составляющая операционной CRM
+
+# Примеры работ
+
+1. https://sp.susu.ru/student/masterthesises.html - Выпускные квалификационные работы 2022 г.
